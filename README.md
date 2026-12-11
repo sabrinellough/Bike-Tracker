@@ -502,5 +502,6 @@ bike-tracker/
 │   └── images/
 │       └── architecture-freertos.jpeg
 └── README.md
+```
+## Auteur : Sabrine ELLOUGH
 
-## Auteurs : Sabrine ELLOUGH
