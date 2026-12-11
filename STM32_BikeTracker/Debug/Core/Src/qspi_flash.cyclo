@@ -1,0 +1,11 @@
+../Core/Src/qspi_flash.c:23:13:cmd_init	1
+../Core/Src/qspi_flash.c:37:13:write_enable	1
+../Core/Src/qspi_flash.c:44:9:QSPI_Flash_ReadStatus	3
+../Core/Src/qspi_flash.c:56:13:wait_ready	3
+../Core/Src/qspi_flash.c:65:10:QSPI_Flash_ReadID	3
+../Core/Src/qspi_flash.c:77:6:QSPI_Flash_Init	1
+../Core/Src/qspi_flash.c:86:6:QSPI_Flash_Read	3
+../Core/Src/qspi_flash.c:100:6:QSPI_Flash_Write	6
+../Core/Src/qspi_flash.c:125:6:QSPI_Flash_EraseSector	3
+../Core/Src/qspi_flash.c:137:6:QSPI_Flash_DeepPowerDown	2
+../Core/Src/qspi_flash.c:145:6:QSPI_Flash_Wake	2

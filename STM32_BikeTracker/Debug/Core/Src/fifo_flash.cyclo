@@ -1,0 +1,16 @@
+../Core/Src/fifo_flash.c:15:24:rec_addr	1
+../Core/Src/fifo_flash.c:16:24:idx_next	1
+../Core/Src/fifo_flash.c:20:17:crc16	4
+../Core/Src/fifo_flash.c:31:17:rec_crc	1
+../Core/Src/fifo_flash.c:36:16:rec_status	1
+../Core/Src/fifo_flash.c:43:13:rec_read	1
+../Core/Src/fifo_flash.c:48:13:rec_mark_done	1
+../Core/Src/fifo_flash.c:55:13:normalise_tail	4
+../Core/Src/fifo_flash.c:67:6:FIFO_Format	3
+../Core/Src/fifo_flash.c:81:6:FIFO_Init	16
+../Core/Src/fifo_flash.c:119:13:sector_prepare	11
+../Core/Src/fifo_flash.c:142:6:FIFO_Push	5
+../Core/Src/fifo_flash.c:171:6:FIFO_RewindRead	1
+../Core/Src/fifo_flash.c:173:6:FIFO_ReadNext	5
+../Core/Src/fifo_flash.c:188:10:FIFO_Ack	10
+../Core/Src/fifo_flash.c:209:10:FIFO_Count	1

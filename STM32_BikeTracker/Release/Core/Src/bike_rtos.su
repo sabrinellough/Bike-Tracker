@@ -1,0 +1,6 @@
+../Core/Src/bike_rtos.c:222:13:Task_BLE_Send_Data	256	static
+../Core/Src/bike_rtos.c:166:13:Task_Mem_Access_Data	96	static
+../Core/Src/bike_rtos.c:123:13:Task_GPS_Get_Data	88	static
+../Core/Src/bike_rtos.c:52:13:Task_Bike_State	72	static
+../Core/Src/bike_rtos.c:34:6:HAL_GPIO_EXTI_Callback	0	static
+../Core/Src/bike_rtos.c:268:6:BikeRTOS_Init	184	static

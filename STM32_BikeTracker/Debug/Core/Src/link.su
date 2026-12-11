@@ -1,0 +1,10 @@
+../Core/Src/link.c:58:13:start_advertising	48	static
+../Core/Src/link.c:68:13:hci_event_cb	48	static
+../Core/Src/link.c:122:6:Link_Init	48	static
+../Core/Src/link.c:168:6:Link_Process	8	static
+../Core/Src/link.c:180:13:notify_chunk	32	static
+../Core/Src/link.c:192:6:Link_SendString	32	static
+../Core/Src/link.c:205:6:Link_SendGPS	232	static
+../Core/Src/link.c:216:6:Link_GetCommand	16	static
+../Core/Src/link.c:226:6:Link_IsConnected	4	static
+../Core/Src/link.c:229:6:Link_IrqFromISR	8	static

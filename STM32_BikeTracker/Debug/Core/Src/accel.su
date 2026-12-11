@@ -1,0 +1,7 @@
+../Core/Src/accel.c:39:13:reg_write	32	static
+../Core/Src/accel.c:44:13:reg_read	32	static
+../Core/Src/accel.c:49:6:Accel_Init	48	static
+../Core/Src/accel.c:98:6:Accel_IsReady	4	static
+../Core/Src/accel.c:100:6:Accel_Stop	8	static
+../Core/Src/accel.c:107:6:Accel_Start	16	static
+../Core/Src/accel.c:117:6:Accel_ReadXYZ	32	static

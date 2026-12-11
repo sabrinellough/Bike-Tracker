@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "784627862930",
+    "firebase_url": "https://bike-tracker-647a3-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "bike-tracker-647a3",
+    "storage_bucket": "bike-tracker-647a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784627862930:android:75e260d95c26443c84054b",
+        "android_client_info": {
+          "package_name": "com.example.bike_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "784627862930-57gg3eo00v4392acoucsebmu800tmumi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZT0ChRde7zFaJNqb3F2AQusChydTnd-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "784627862930-57gg3eo00v4392acoucsebmu800tmumi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784627862930:android:480ea2b25096529584054b",
+        "android_client_info": {
+          "package_name": "com.isi.bikeTracke"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "784627862930-57gg3eo00v4392acoucsebmu800tmumi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZT0ChRde7zFaJNqb3F2AQusChydTnd-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "784627862930-57gg3eo00v4392acoucsebmu800tmumi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

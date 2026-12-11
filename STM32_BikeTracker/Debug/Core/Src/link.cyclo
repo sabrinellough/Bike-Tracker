@@ -1,0 +1,10 @@
+../Core/Src/link.c:58:13:start_advertising	2
+../Core/Src/link.c:68:13:hci_event_cb	12
+../Core/Src/link.c:122:6:Link_Init	9
+../Core/Src/link.c:168:6:Link_Process	3
+../Core/Src/link.c:180:13:notify_chunk	4
+../Core/Src/link.c:192:6:Link_SendString	7
+../Core/Src/link.c:205:6:Link_SendGPS	1
+../Core/Src/link.c:216:6:Link_GetCommand	3
+../Core/Src/link.c:226:6:Link_IsConnected	1
+../Core/Src/link.c:229:6:Link_IrqFromISR	1

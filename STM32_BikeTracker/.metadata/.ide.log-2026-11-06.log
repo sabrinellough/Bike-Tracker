@@ -1,0 +1,16 @@
+2026-11-06 18:57:48,464 [INFO] Activator:176 - 
+
+
+2026-11-06 18:57:48,467 [INFO] Activator:177 - !SESSION log4j initialized
+2026-11-06 18:57:51,994 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-11-06 19:00:44,771 [INFO] Activator:176 - 
+
+
+2026-11-06 19:00:44,774 [INFO] Activator:177 - !SESSION log4j initialized
+2026-11-06 19:00:47,802 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-11-06 19:02:59,520 [INFO] Activator:176 - 
+
+
+2026-11-06 19:02:59,523 [INFO] Activator:177 - !SESSION log4j initialized
+2026-11-06 19:03:03,116 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-11-06 19:03:16,428 [ERROR] AdobePublisher:187 - Exception while getting the server answer: java.net.SocketTimeoutException: Read timed out
