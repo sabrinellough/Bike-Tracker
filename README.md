@@ -502,12 +502,5 @@ bike-tracker/
 │   └── images/
 │       └── architecture-freertos.jpeg
 └── README.md
-```
 
-Fichiers à ne pas versionner (`.gitignore`) : `build/`, `.dart_tool/`, `Debug/`, `Release/`, `*.elf`, `*.map`, et les fichiers de configuration propres à votre projet Firebase si vous publiez le dépôt (`android/app/google-services.json`, `lib/firebase_options.dart`).
-
-## Auteurs et licence
-
-- **Auteur(s)** : à compléter.
-- **Licence** : à choisir (par exemple MIT) et à ajouter dans un fichier `LICENSE`.
-- **Remerciements** : à compléter (encadrant, établissement).
+## Auteurs : Sabrine ELLOUGH
